@@ -1,0 +1,87 @@
+{
+  "folders": [
+    {
+      "name": "Backend (Spring Boot)",
+      "path": "backend"
+    },
+    {
+      "name": "Frontend (React)",
+      "path": "frontend"
+    }
+  ],
+  "settings": {
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.jdt.ls.lombokSupport.enabled": true,
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+    "[javascript]": {
+      "editor.tabSize": 2
+    },
+    "[javascriptreact]": {
+      "editor.tabSize": 2
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "vmware.vscode-spring-boot",
+      "vscjava.vscode-java-pack",
+      "gabrielbb.vscode-lombok",
+      "vscjava.vscode-spring-initializr",
+      "vscjava.vscode-maven",
+      "esbenp.prettier-vscode",
+      "dsznajder.es7-react-js-snippets"
+    ]
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "type": "java",
+        "name": "Run Spring Boot Backend",
+        "request": "launch",
+        "mainClass": "com.supplychain.SupplyChainApplication",
+        "projectName": "supply-chain-backend"
+      }
+    ]
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Start Backend",
+        "type": "shell",
+        "command": "mvn spring-boot:run",
+        "options": {
+          "cwd": "${workspaceFolder:Backend (Spring Boot)}"
+        },
+        "group": "build",
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated"
+        }
+      },
+      {
+        "label": "Start Frontend",
+        "type": "shell",
+        "command": "npm run dev",
+        "options": {
+          "cwd": "${workspaceFolder:Frontend (React)}"
+        },
+        "group": "build",
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated"
+        }
+      },
+      {
+        "label": "Install Frontend Deps",
+        "type": "shell",
+        "command": "npm install",
+        "options": {
+          "cwd": "${workspaceFolder:Frontend (React)}"
+        },
+        "group": "build"
+      }
+    ]
+  }
+}

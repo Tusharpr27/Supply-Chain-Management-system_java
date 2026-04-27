@@ -1,0 +1,1585 @@
+Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
+Maven home: C:\Users\tusha\tools\apache-maven-3.9.9
+Java version: 23.0.2, vendor: Oracle Corporation, runtime: C:\Program Files\Java\jdk-23
+Default locale: en_IN, platform encoding: UTF-8
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+[DEBUG] Created new class realm maven.api
+[DEBUG] Importing foreign packages into class realm maven.api
+[DEBUG]   Imported: javax.annotation.* < plexus.core
+[DEBUG]   Imported: javax.annotation.security.* < plexus.core
+[DEBUG]   Imported: javax.inject.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.artifact < plexus.core
+[DEBUG]   Imported: org.apache.maven.classrealm < plexus.core
+[DEBUG]   Imported: org.apache.maven.cli < plexus.core
+[DEBUG]   Imported: org.apache.maven.configuration < plexus.core
+[DEBUG]   Imported: org.apache.maven.exception < plexus.core
+[DEBUG]   Imported: org.apache.maven.execution < plexus.core
+[DEBUG]   Imported: org.apache.maven.execution.scope < plexus.core
+[DEBUG]   Imported: org.apache.maven.graph < plexus.core
+[DEBUG]   Imported: org.apache.maven.lifecycle < plexus.core
+[DEBUG]   Imported: org.apache.maven.model < plexus.core
+[DEBUG]   Imported: org.apache.maven.monitor < plexus.core
+[DEBUG]   Imported: org.apache.maven.plugin < plexus.core
+[DEBUG]   Imported: org.apache.maven.profiles < plexus.core
+[DEBUG]   Imported: org.apache.maven.project < plexus.core
+[DEBUG]   Imported: org.apache.maven.reporting < plexus.core
+[DEBUG]   Imported: org.apache.maven.repository < plexus.core
+[DEBUG]   Imported: org.apache.maven.rtinfo < plexus.core
+[DEBUG]   Imported: org.apache.maven.settings < plexus.core
+[DEBUG]   Imported: org.apache.maven.toolchain < plexus.core
+[DEBUG]   Imported: org.apache.maven.usability < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.authentication < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.authorization < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.events < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.observers < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.proxy < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.repository < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.resource < plexus.core
+[DEBUG]   Imported: org.codehaus.classworlds < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.* < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.classworlds < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.component < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.configuration < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.container < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.context < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.lifecycle < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.logging < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.personality < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.Xpp3Dom < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlPullParser < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlPullParserException < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlSerializer < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.* < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.artifact < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.collection < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.deployment < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.graph < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.impl < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.installation < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.internal.impl < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.metadata < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.repository < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.resolution < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.spi < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.transfer < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.util < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.version < plexus.core
+[DEBUG]   Imported: org.fusesource.jansi.* < plexus.core
+[DEBUG]   Imported: org.slf4j.* < plexus.core
+[DEBUG]   Imported: org.slf4j.event.* < plexus.core
+[DEBUG]   Imported: org.slf4j.helpers.* < plexus.core
+[DEBUG]   Imported: org.slf4j.spi.* < plexus.core
+[DEBUG] Populating class realm maven.api
+[DEBUG] Created adapter factory; available factories [file-lock, rwlock-local, semaphore-local, noop]; available name mappers [discriminating, file-gav, file-hgav, file-static, gav, static]
+[INFO] Error stacktraces are turned on.
+[DEBUG] Message scheme: color
+[DEBUG] Message styles: debug info warning error success failure strong mojo project
+[DEBUG] Reading global settings from C:\Users\tusha\tools\apache-maven-3.9.9\conf\settings.xml
+[DEBUG] Reading user settings from C:\Users\tusha\.m2\settings.xml
+[DEBUG] Reading global toolchains from C:\Users\tusha\tools\apache-maven-3.9.9\conf\toolchains.xml
+[DEBUG] Reading user toolchains from C:\Users\tusha\.m2\toolchains.xml
+[DEBUG] Using local repository at C:\Users\tusha\.m2\repository
+[DEBUG] Using manager EnhancedLocalRepositoryManager with priority 10.0 for C:\Users\tusha\.m2\repository
+[INFO] Scanning for projects...
+[DEBUG] Creating adapter using nameMapper 'gav' and factory 'rwlock-local'
+[DEBUG] Extension realms for project com.supplychain:supply-chain-backend:jar:1.0.0: (none)
+[DEBUG] Looking up lifecycle mappings for packaging jar from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project org.springframework.boot:spring-boot-starter-parent:pom:3.2.0: (none)
+[DEBUG] Looking up lifecycle mappings for packaging pom from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project org.springframework.boot:spring-boot-dependencies:pom:3.2.0: (none)
+[DEBUG] Looking up lifecycle mappings for packaging pom from ClassRealm[plexus.core, parent: null]
+[DEBUG] === REACTOR BUILD PLAN ================================================
+[DEBUG] Project: com.supplychain:supply-chain-backend:jar:1.0.0
+[DEBUG] Tasks:   [compile]
+[DEBUG] Style:   Regular
+[DEBUG] =======================================================================
+[INFO] 
+[INFO] ----------------< com.supplychain:supply-chain-backend >----------------
+[INFO] Building Supply Chain Logistics Tracking System 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] === PROJECT BUILD PLAN ================================================
+[DEBUG] Project:       com.supplychain:supply-chain-backend:1.0.0
+[DEBUG] Dependencies (collect): []
+[DEBUG] Dependencies (resolve): [compile]
+[DEBUG] Repositories (dependencies): [central (https://repo.maven.apache.org/maven2, default, releases)]
+[DEBUG] Repositories (plugins)     : [central (https://repo.maven.apache.org/maven2, default, releases)]
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-resources-plugin:3.3.1:resources (default-resources)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <addDefaultExcludes default-value="true"/>
+  <buildFilters default-value="${project.build.filters}"/>
+  <delimiters>
+    <delimiter>@</delimiter>
+  </delimiters>
+  <encoding default-value="${project.build.sourceEncoding}"/>
+  <escapeWindowsPaths default-value="true"/>
+  <fileNameFiltering default-value="false"/>
+  <includeEmptyDirs default-value="false"/>
+  <outputDirectory default-value="${project.build.outputDirectory}"/>
+  <overwrite default-value="false"/>
+  <project default-value="${project}"/>
+  <propertiesEncoding>UTF-8</propertiesEncoding>
+  <resources default-value="${project.resources}"/>
+  <session default-value="${session}"/>
+  <skip default-value="false">${maven.resources.skip}</skip>
+  <supportMultiLineFiltering default-value="false"/>
+  <useBuildFilters default-value="true"/>
+  <useDefaultDelimiters default-value="true">false</useDefaultDelimiters>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <annotationProcessorPaths>
+    <path>
+      <groupId>org.projectlombok</groupId>
+      <artifactId>lombok</artifactId>
+      <version>1.18.42</version>
+    </path>
+  </annotationProcessorPaths>
+  <basedir default-value="${basedir}"/>
+  <buildDirectory default-value="${project.build.directory}"/>
+  <compilePath default-value="${project.compileClasspathElements}"/>
+  <compileSourceRoots default-value="${project.compileSourceRoots}"/>
+  <compilerId default-value="javac">${maven.compiler.compilerId}</compilerId>
+  <compilerReuseStrategy default-value="${reuseCreated}">${maven.compiler.compilerReuseStrategy}</compilerReuseStrategy>
+  <compilerVersion>${maven.compiler.compilerVersion}</compilerVersion>
+  <createMissingPackageInfoClass default-value="true">${maven.compiler.createMissingPackageInfoClass}</createMissingPackageInfoClass>
+  <debug default-value="true">${maven.compiler.debug}</debug>
+  <debugFileName default-value="javac"/>
+  <debuglevel>${maven.compiler.debuglevel}</debuglevel>
+  <enablePreview default-value="false">${maven.compiler.enablePreview}</enablePreview>
+  <encoding default-value="${project.build.sourceEncoding}">${encoding}</encoding>
+  <executable>${maven.compiler.executable}</executable>
+  <failOnError default-value="true">${maven.compiler.failOnError}</failOnError>
+  <failOnWarning default-value="false">${maven.compiler.failOnWarning}</failOnWarning>
+  <forceJavacCompilerUse default-value="false">${maven.compiler.forceJavacCompilerUse}</forceJavacCompilerUse>
+  <fork default-value="false">${maven.compiler.fork}</fork>
+  <generatedSourcesDirectory default-value="${project.build.directory}/generated-sources/annotations"/>
+  <implicit>${maven.compiler.implicit}</implicit>
+  <maxmem>${maven.compiler.maxmem}</maxmem>
+  <meminitial>${maven.compiler.meminitial}</meminitial>
+  <mojoExecution default-value="${mojoExecution}"/>
+  <optimize default-value="false">${maven.compiler.optimize}</optimize>
+  <outputDirectory default-value="${project.build.outputDirectory}"/>
+  <parameters default-value="false">true</parameters>
+  <proc>full</proc>
+  <project default-value="${project}"/>
+  <projectArtifact default-value="${project.artifact}"/>
+  <release>17</release>
+  <session default-value="${session}"/>
+  <showCompilationChanges default-value="false">${maven.compiler.showCompilationChanges}</showCompilationChanges>
+  <showDeprecation default-value="false">${maven.compiler.showDeprecation}</showDeprecation>
+  <showWarnings default-value="true">${maven.compiler.showWarnings}</showWarnings>
+  <skipMain>${maven.main.skip}</skipMain>
+  <skipMultiThreadWarning default-value="false">${maven.compiler.skipMultiThreadWarning}</skipMultiThreadWarning>
+  <source default-value="1.8">${maven.compiler.source}</source>
+  <staleMillis default-value="0">${lastModGranularityMs}</staleMillis>
+  <target default-value="1.8">${maven.compiler.target}</target>
+  <useIncrementalCompilation default-value="true">${maven.compiler.useIncrementalCompilation}</useIncrementalCompilation>
+  <verbose default-value="false">${maven.compiler.verbose}</verbose>
+</configuration>
+[DEBUG] =======================================================================
+[DEBUG] Using mirror maven-default-http-blocker (http://0.0.0.0/) for ow2-snapshot (http://repository.ow2.org/nexus/content/repositories/snapshots).
+[DEBUG] Using mirror maven-default-http-blocker (http://0.0.0.0/) for vaadin-snapshots (http://oss.sonatype.org/content/repositories/vaadin-snapshots/).
+[DEBUG] Using mirror maven-default-http-blocker (http://0.0.0.0/) for vaadin-releases (http://oss.sonatype.org/content/repositories/vaadin-releases/).
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=5625400, ConflictMarker.markTime=428300, ConflictMarker.nodeCount=214, ConflictIdSorter.graphTime=5455900, ConflictIdSorter.topsortTime=3851500, ConflictIdSorter.conflictIdCount=102, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=37074700, ConflictResolver.conflictItemCount=208, DfDependencyCollector.collectTime=613496100, DfDependencyCollector.transformTime=70210700}
+[DEBUG] com.supplychain:supply-chain-backend:jar:1.0.0
+[DEBUG]    org.springframework.boot:spring-boot-starter-web:jar:3.2.0:compile
+[DEBUG]       org.springframework.boot:spring-boot-starter:jar:3.2.0:compile (version managed from 3.2.0)
+[DEBUG]          org.springframework.boot:spring-boot:jar:3.2.0:compile (version managed from 3.2.0)
+[DEBUG]          org.springframework.boot:spring-boot-autoconfigure:jar:3.2.0:compile (version managed from 3.2.0)
+[DEBUG]          org.springframework.boot:spring-boot-starter-logging:jar:3.2.0:compile (version managed from 3.2.0)
+[DEBUG]             ch.qos.logback:logback-classic:jar:1.4.11:compile (version managed from 1.4.11)
+[DEBUG]                ch.qos.logback:logback-core:jar:1.4.11:compile (version managed from 1.4.11)
+[DEBUG]             org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1:compile (version managed from 2.21.1)
+[DEBUG]                org.apache.logging.log4j:log4j-api:jar:2.21.1:compile (version managed from 2.21.1)
+[DEBUG]             org.slf4j:jul-to-slf4j:jar:2.0.9:compile (version managed from 2.0.9)
+[DEBUG]          jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile (version managed from 2.1.1)
+[DEBUG]          org.yaml:snakeyaml:jar:2.2:compile (version managed from 2.2)
+[DEBUG]       org.springframework.boot:spring-boot-starter-json:jar:3.2.0:compile (version managed from 3.2.0)
+[DEBUG]          com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.3:compile (version managed from 2.15.3)
+[DEBUG]          com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.3:compile (version managed from 2.15.3)
+[DEBUG]          com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.3:compile (version managed from 2.15.3)
+[DEBUG]       org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.0:compile (version managed from 3.2.0)
+[DEBUG]          org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.16:compile (version managed from 10.1.16)
+[DEBUG]          org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.16:compile (version managed from 10.1.16)
+[DEBUG]       org.springframework:spring-web:jar:6.1.1:compile (version managed from 6.1.1)
+[DEBUG]          org.springframework:spring-beans:jar:6.1.1:compile (version managed from 6.1.1)
+[DEBUG]          io.micrometer:micrometer-observation:jar:1.12.0:compile (version managed from 1.12.0)
+[DEBUG]             io.micrometer:micrometer-commons:jar:1.12.0:compile (version managed from 1.12.0)
+[DEBUG]       org.springframework:spring-webmvc:jar:6.1.1:compile (version managed from 6.1.1)
+[DEBUG]          org.springframework:spring-context:jar:6.1.1:compile (version managed from 6.1.1)
+[DEBUG]          org.springframework:spring-expression:jar:6.1.1:compile (version managed from 6.1.1)
+[DEBUG]    org.springframework.boot:spring-boot-starter-data-jpa:jar:3.2.0:compile
+[DEBUG]       org.springframework.boot:spring-boot-starter-aop:jar:3.2.0:compile (version managed from 3.2.0)
+[DEBUG]          org.aspectj:aspectjweaver:jar:1.9.20.1:compile (version managed from 1.9.20.1)
+[DEBUG]       org.springframework.boot:spring-boot-starter-jdbc:jar:3.2.0:compile (version managed from 3.2.0)
+[DEBUG]          com.zaxxer:HikariCP:jar:5.0.1:compile (version managed from 5.0.1)
+[DEBUG]          org.springframework:spring-jdbc:jar:6.1.1:compile (version managed from 6.1.1)
+[DEBUG]       org.hibernate.orm:hibernate-core:jar:6.3.1.Final:compile (version managed from 6.3.1.Final)
+[DEBUG]          jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile (version managed from 3.1.0)
+[DEBUG]          jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile (version managed from 2.0.1)
+[DEBUG]          org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile (version managed from 3.5.0.Final)
+[DEBUG]          org.hibernate.common:hibernate-commons-annotations:jar:6.0.6.Final:runtime
+[DEBUG]          io.smallrye:jandex:jar:3.1.2:runtime
+[DEBUG]          com.fasterxml:classmate:jar:1.6.0:compile (version managed from 1.5.1)
+[DEBUG]          net.bytebuddy:byte-buddy:jar:1.14.10:runtime (version managed from 1.14.7)
+[DEBUG]          org.glassfish.jaxb:jaxb-runtime:jar:4.0.4:runtime (version managed from 4.0.2)
+[DEBUG]             org.glassfish.jaxb:jaxb-core:jar:4.0.4:runtime (version managed from 4.0.4)
+[DEBUG]                org.eclipse.angus:angus-activation:jar:2.0.1:runtime (version managed from 2.0.1)
+[DEBUG]                org.glassfish.jaxb:txw2:jar:4.0.4:runtime (version managed from 4.0.4)
+[DEBUG]                com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime (version managed from 4.1.2)
+[DEBUG]          jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime
+[DEBUG]          org.antlr:antlr4-runtime:jar:4.10.1:compile
+[DEBUG]       org.springframework.data:spring-data-jpa:jar:3.2.0:compile (version managed from 3.2.0)
+[DEBUG]          org.springframework.data:spring-data-commons:jar:3.2.0:compile (version managed from 3.2.0)
+[DEBUG]          org.springframework:spring-orm:jar:6.1.1:compile (version managed from 6.1.0)
+[DEBUG]          org.springframework:spring-tx:jar:6.1.1:compile (version managed from 6.1.0)
+[DEBUG]          org.slf4j:slf4j-api:jar:2.0.9:compile (version managed from 2.0.2)
+[DEBUG]       org.springframework:spring-aspects:jar:6.1.1:compile (version managed from 6.1.1)
+[DEBUG]    org.springframework.boot:spring-boot-starter-security:jar:3.2.0:compile
+[DEBUG]       org.springframework:spring-aop:jar:6.1.1:compile (version managed from 6.1.1)
+[DEBUG]       org.springframework.security:spring-security-config:jar:6.2.0:compile (version managed from 6.2.0)
+[DEBUG]          org.springframework.security:spring-security-core:jar:6.2.0:compile (version managed from 6.2.0)
+[DEBUG]             org.springframework.security:spring-security-crypto:jar:6.2.0:compile (version managed from 6.2.0)
+[DEBUG]       org.springframework.security:spring-security-web:jar:6.2.0:compile (version managed from 6.2.0)
+[DEBUG]    org.springframework.boot:spring-boot-starter-validation:jar:3.2.0:compile
+[DEBUG]       org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.16:compile (version managed from 10.1.16)
+[DEBUG]       org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile (version managed from 8.0.1.Final)
+[DEBUG]          jakarta.validation:jakarta.validation-api:jar:3.0.2:compile (version managed from 3.0.2)
+[DEBUG]    com.mysql:mysql-connector-j:jar:8.1.0:runtime (exclusions managed from [com.google.protobuf:protobuf-java:*:*])
+[DEBUG]    com.h2database:h2:jar:2.2.224:runtime
+[DEBUG]    io.jsonwebtoken:jjwt-api:jar:0.11.5:compile
+[DEBUG]    io.jsonwebtoken:jjwt-impl:jar:0.11.5:runtime
+[DEBUG]    io.jsonwebtoken:jjwt-jackson:jar:0.11.5:runtime
+[DEBUG]       com.fasterxml.jackson.core:jackson-databind:jar:2.15.3:compile (version managed from 2.12.6.1)
+[DEBUG]          com.fasterxml.jackson.core:jackson-annotations:jar:2.15.3:compile (version managed from 2.15.3)
+[DEBUG]          com.fasterxml.jackson.core:jackson-core:jar:2.15.3:compile (version managed from 2.15.3)
+[DEBUG]    org.projectlombok:lombok:jar:1.18.42:provided
+[DEBUG]    org.springframework.boot:spring-boot-starter-test:jar:3.2.0:test
+[DEBUG]       org.springframework.boot:spring-boot-test:jar:3.2.0:test (version managed from 3.2.0)
+[DEBUG]       org.springframework.boot:spring-boot-test-autoconfigure:jar:3.2.0:test (version managed from 3.2.0)
+[DEBUG]       com.jayway.jsonpath:json-path:jar:2.8.0:test (version managed from 2.8.0)
+[DEBUG]       jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.1:runtime (version managed from 4.0.1)
+[DEBUG]          jakarta.activation:jakarta.activation-api:jar:2.1.2:runtime (version managed from 2.1.2)
+[DEBUG]       net.minidev:json-smart:jar:2.5.0:test (version managed from 2.5.0)
+[DEBUG]          net.minidev:accessors-smart:jar:2.5.0:test
+[DEBUG]             org.ow2.asm:asm:jar:9.3:test
+[DEBUG]       org.assertj:assertj-core:jar:3.24.2:test (version managed from 3.24.2)
+[DEBUG]       org.awaitility:awaitility:jar:4.2.0:test (version managed from 4.2.0)
+[DEBUG]       org.hamcrest:hamcrest:jar:2.2:test (version managed from 2.2)
+[DEBUG]       org.junit.jupiter:junit-jupiter:jar:5.10.1:test (version managed from 5.10.1)
+[DEBUG]          org.junit.jupiter:junit-jupiter-api:jar:5.10.1:test (version managed from 5.10.1)
+[DEBUG]             org.opentest4j:opentest4j:jar:1.3.0:test
+[DEBUG]             org.junit.platform:junit-platform-commons:jar:1.10.1:test (version managed from 1.10.1)
+[DEBUG]             org.apiguardian:apiguardian-api:jar:1.1.2:test
+[DEBUG]          org.junit.jupiter:junit-jupiter-params:jar:5.10.1:test (version managed from 5.10.1)
+[DEBUG]          org.junit.jupiter:junit-jupiter-engine:jar:5.10.1:test (version managed from 5.10.1)
+[DEBUG]             org.junit.platform:junit-platform-engine:jar:1.10.1:test (version managed from 1.10.1)
+[DEBUG]       org.mockito:mockito-core:jar:5.7.0:test (version managed from 5.7.0)
+[DEBUG]          net.bytebuddy:byte-buddy-agent:jar:1.14.10:test (version managed from 1.14.9)
+[DEBUG]          org.objenesis:objenesis:jar:3.3:test
+[DEBUG]       org.mockito:mockito-junit-jupiter:jar:5.7.0:test (version managed from 5.7.0)
+[DEBUG]       org.skyscreamer:jsonassert:jar:1.5.1:test (version managed from 1.5.1)
+[DEBUG]          com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[DEBUG]       org.springframework:spring-core:jar:6.1.1:compile (version managed from 6.1.1)
+[DEBUG]          org.springframework:spring-jcl:jar:6.1.1:compile (version managed from 6.1.1)
+[DEBUG]       org.springframework:spring-test:jar:6.1.1:test (version managed from 6.1.1)
+[DEBUG]       org.xmlunit:xmlunit-core:jar:2.9.1:test (version managed from 2.9.1)
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ supply-chain-backend ---
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=208900, ConflictMarker.markTime=66200, ConflictMarker.nodeCount=13, ConflictIdSorter.graphTime=114800, ConflictIdSorter.topsortTime=20200, ConflictIdSorter.conflictIdCount=9, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=433100, ConflictResolver.conflictItemCount=13, DfDependencyCollector.collectTime=99969100, DfDependencyCollector.transformTime=868900}
+[DEBUG] org.apache.maven.plugins:maven-resources-plugin:jar:3.3.1
+[DEBUG]    org.codehaus.plexus:plexus-interpolation:jar:1.26:runtime
+[DEBUG]    org.codehaus.plexus:plexus-utils:jar:3.5.1:compile
+[DEBUG]    org.apache.maven.shared:maven-filtering:jar:3.3.1:compile
+[DEBUG]       javax.inject:javax.inject:jar:1:compile
+[DEBUG]       org.slf4j:slf4j-api:jar:1.7.36:compile
+[DEBUG]       org.sonatype.plexus:plexus-build-api:jar:0.0.7:compile
+[DEBUG]    commons-io:commons-io:jar:2.11.0:compile
+[DEBUG]    org.apache.commons:commons-lang3:jar:3.12.0:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[DEBUG]   Included: org.apache.maven.plugins:maven-resources-plugin:jar:3.3.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-interpolation:jar:1.26
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:3.5.1
+[DEBUG]   Included: org.apache.maven.shared:maven-filtering:jar:3.3.1
+[DEBUG]   Included: org.sonatype.plexus:plexus-build-api:jar:0.0.7
+[DEBUG]   Included: commons-io:commons-io:jar:2.11.0
+[DEBUG]   Included: org.apache.commons:commons-lang3:jar:3.12.0
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-resources-plugin:3.3.1:resources from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@70dea4e]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-resources-plugin:3.3.1:resources:default-resources' with basic configurator -->
+[DEBUG]   (f) addDefaultExcludes = true
+[DEBUG]   (f) buildFilters = []
+[DEBUG]   (s) delimiters = [@]
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) escapeWindowsPaths = true
+[DEBUG]   (f) fileNameFiltering = false
+[DEBUG]   (s) includeEmptyDirs = false
+[DEBUG]   (s) outputDirectory = c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\classes
+[DEBUG]   (s) overwrite = false
+[DEBUG]   (f) project = MavenProject: com.supplychain:supply-chain-backend:1.0.0 @ c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\pom.xml
+[DEBUG]   (f) propertiesEncoding = UTF-8
+[DEBUG]   (s) resources = [Resource {targetPath: null, filtering: true, FileSet {directory: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\resources, PatternSet [includes: {**/application*.yml, **/application*.yaml, **/application*.properties}, excludes: {}]}}, Resource {targetPath: null, filtering: false, FileSet {directory: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\resources, PatternSet [includes: {}, excludes: {**/application*.yml, **/application*.yaml, **/application*.properties}]}}]
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@7a81065e
+[DEBUG]   (f) skip = false
+[DEBUG]   (f) supportMultiLineFiltering = false
+[DEBUG]   (f) useBuildFilters = true
+[DEBUG]   (s) useDefaultDelimiters = false
+[DEBUG] -- end configuration --
+[DEBUG] properties used:
+[DEBUG] activemq.version: 5.18.3
+[DEBUG] angus-mail.version: 2.0.2
+[DEBUG] artemis.version: 2.31.2
+[DEBUG] aspectj.version: 1.9.20.1
+[DEBUG] assertj.version: 3.24.2
+[DEBUG] awaitility.version: 4.2.0
+[DEBUG] brave.version: 5.16.0
+[DEBUG] build-helper-maven-plugin.version: 3.4.0
+[DEBUG] byte-buddy.version: 1.14.10
+[DEBUG] cache2k.version: 2.6.1.Final
+[DEBUG] caffeine.version: 3.1.8
+[DEBUG] cassandra-driver.version: 4.17.0
+[DEBUG] classmate.version: 1.6.0
+[DEBUG] classworlds.conf: C:\Users\tusha\tools\apache-maven-3.9.9\bin\m2.conf
+[DEBUG] commons-codec.version: 1.16.0
+[DEBUG] commons-dbcp2.version: 2.10.0
+[DEBUG] commons-lang3.version: 3.13.0
+[DEBUG] commons-pool.version: 1.6
+[DEBUG] commons-pool2.version: 2.12.0
+[DEBUG] couchbase-client.version: 3.4.11
+[DEBUG] crac.version: 1.4.0
+[DEBUG] db2-jdbc.version: 11.5.9.0
+[DEBUG] dependency-management-plugin.version: 1.1.4
+[DEBUG] derby.version: 10.16.1.1
+[DEBUG] dropwizard-metrics.version: 4.2.22
+[DEBUG] ehcache3.version: 3.10.8
+[DEBUG] elasticsearch-client.version: 8.10.4
+[DEBUG] env.=C:: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend
+[DEBUG] env.=EXITCODE: 00000000
+[DEBUG] env.ACSETUPSVCPORT: 23210
+[DEBUG] env.ACSVCPORT: 17532
+[DEBUG] env.ALLUSERSPROFILE: C:\ProgramData
+[DEBUG] env.APPDATA: C:\Users\tusha\AppData\Roaming
+[DEBUG] env.CHROME_CRASHPAD_PIPE_NAME: \\.\pipe\crashpad_27888_UHOFONRFSDZKFJMM
+[DEBUG] env.CLASSWORLDS_JAR: "C:\Users\tusha\tools\apache-maven-3.9.9\boot\plexus-classworlds-2.8.0.jar"
+[DEBUG] env.CLASSWORLDS_LAUNCHER: org.codehaus.plexus.classworlds.launcher.Launcher
+[DEBUG] env.COLORTERM: truecolor
+[DEBUG] env.COMMONPROGRAMFILES: C:\Program Files\Common Files
+[DEBUG] env.COMMONPROGRAMFILES(X86): C:\Program Files (x86)\Common Files
+[DEBUG] env.COMMONPROGRAMW6432: C:\Program Files\Common Files
+[DEBUG] env.COMPUTERNAME: PEGASUS
+[DEBUG] env.COMSPEC: C:\WINDOWS\system32\cmd.exe
+[DEBUG] env.DRIVERDATA: C:\Windows\System32\Drivers\DriverData
+[DEBUG] env.EFC_26500_1262719628: 1
+[DEBUG] env.EFC_26500_1592913036: 1
+[DEBUG] env.EFC_26500_2283032206: 1
+[DEBUG] env.EFC_26500_2775293581: 1
+[DEBUG] env.EFC_26500_3789132940: 1
+[DEBUG] env.ERROR_CODE: 0
+[DEBUG] env.EXEC_DIR: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend
+[DEBUG] env.FALCON_CATALOG_PATH: G:\FalconCatalog
+[DEBUG] env.GEMINI_CLI_IDE_AUTH_TOKEN: b6a642b2-6a66-46ad-a069-bc1c2bc2d8ea
+[DEBUG] env.GEMINI_CLI_IDE_SERVER_PORT: 65268
+[DEBUG] env.GEMINI_CLI_IDE_WORKSPACE_PATH: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)
+[DEBUG] env.GIT_ASKPASS: c:\Users\tusha\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\493597c785d4c5cb\askpass.sh
+[DEBUG] env.GIT_EDITOR: :
+[DEBUG] env.GIT_MERGE_AUTOEDIT: no
+[DEBUG] env.GIT_PAGER: cat
+[DEBUG] env.HOMEDRIVE: C:
+[DEBUG] env.HOMEPATH: \Users\tusha
+[DEBUG] env.IGCCSVC_DB: AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAjhmBXOAaxUutgKpoLR7UNwQAAAACAAAAAAAQZgAAAAEAACAAAABFOFWmfNEOJk1rOInhNvVXfKoxh9HY8mMZWjZwHRcPNwAAAAAOgAAAAAIAACAAAAAxXxqNAU21SB4BKD7xMdoSqyJ/fyn7lTchgjMU2VNy4mAAAADm2dPYtlOTE8eK29twgFMkn0Hhz2IRZuJmpkU0q2efcSgZ8N/Od2u7o3Fho/lQ2vCdfaRkzoKtha6cLQNWxytbqX2gDtJcdl8PR3+mvGauYC2MQKIYGs5BnJvEfG2+II9AAAAADbkD6hKNETJjAtDVzwk6bFktj0YiLWLtafPISzo0IWevO4O45g4trBnZoiy/O2/5gLG7Zm/pLXHhKWzu8AW5Gw==
+[DEBUG] env.INTEL_DEV_REDIST: C:\Program Files (x86)\Common Files\Intel\Shared Libraries\
+[DEBUG] env.JAVACMD: C:\Program Files\Java\jdk-23\bin\java.exe
+[DEBUG] env.JAVA_HOME: C:\Program Files\Java\jdk-23
+[DEBUG] env.JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+[DEBUG] env.JVMCONFIG: \.mvn\jvm.config
+[DEBUG] env.LANG: en_US.UTF-8
+[DEBUG] env.LOCALAPPDATA: C:\Users\tusha\AppData\Local
+[DEBUG] env.LOGONSERVER: \\PEGASUS
+[DEBUG] env.MAVEN_CMD_LINE_ARGS: -X -DskipTests compile
+[DEBUG] env.MAVEN_HOME: C:\Users\tusha\tools\apache-maven-3.9.9
+[DEBUG] env.MAVEN_PROJECTBASEDIR: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend
+[DEBUG] env.MIC_LD_LIBRARY_PATH: C:\Program Files (x86)\Common Files\Intel\Shared Libraries\compiler\lib\mic
+[DEBUG] env.NUMBER_OF_PROCESSORS: 16
+[DEBUG] env.ONEDRIVE: C:\Users\tusha\OneDrive
+[DEBUG] env.OS: Windows_NT
+[DEBUG] env.PATH: C:\Program Files\Java\jdk-23\bin;C:\Users\tusha\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin;c:\Users\tusha\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\tusha\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\tusha\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin;Z:\Microsoft VS Code;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;c:\program files (x86)\common files\intel\shared libraries\redist\intel64\compiler;c:\windows\system32;c:\windows;c:\windows\system32\wbem;c:\windows\system32\windowspowershell\v1.0\;c:\windows\system32\openssh\;c:\program files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\MinGW\bin;C:\Program Files\Java\jdk-23\bin;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;;C:\WINDOWS\system32\config\systemprofile\AppData\Local\Muse Hub\lib;;C:\Program Files\Docker\Docker\resources\bin;C:\Users\tusha\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\tusha\AppData\Local\Programs\Python\Python313\;C:\Users\tusha\AppData\Local\Programs\Python\Launcher\;C:\Users\tusha\AppData\Local\Microsoft\WindowsApps;C:\Users\tusha\AppData\Local\Muse Hub\lib;C:\Users\tusha\AppData\Local\GitHubDesktop\bin;C:\Users\tusha\AppData\Local\Programs\Ollama;C:\Users\tusha\AppData\Roaming\npm;C:\Users\tusha\AppData\Local\Python\bin;Z:\Microsoft VS Code\bin;Z:\Antigravity\bin
+[DEBUG] env.PATHEXT: .COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+[DEBUG] env.PROCESSOR_ARCHITECTURE: AMD64
+[DEBUG] env.PROCESSOR_IDENTIFIER: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+[DEBUG] env.PROCESSOR_LEVEL: 6
+[DEBUG] env.PROCESSOR_REVISION: 9a03
+[DEBUG] env.PROGRAMDATA: C:\ProgramData
+[DEBUG] env.PROGRAMFILES: C:\Program Files
+[DEBUG] env.PROGRAMFILES(X86): C:\Program Files (x86)
+[DEBUG] env.PROGRAMW6432: C:\Program Files
+[DEBUG] env.PROMPT: $P$G
+[DEBUG] env.PSMODULEPATH: C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+[DEBUG] env.PUBLIC: C:\Users\Public
+[DEBUG] env.PYTHONSTARTUP: c:\Users\tusha\AppData\Roaming\Code\User\workspaceStorage\93798f98df93bae937406c10c6ceda17\ms-python.python\pythonrc.py
+[DEBUG] env.PYTHON_BASIC_REPL: 1
+[DEBUG] env.RLSSVCPORT: 22112
+[DEBUG] env.SESSIONNAME: Console
+[DEBUG] env.SYSTEMDRIVE: C:
+[DEBUG] env.SYSTEMROOT: C:\WINDOWS
+[DEBUG] env.TEMP: C:\Users\tusha\AppData\Local\Temp
+[DEBUG] env.TERM_PROGRAM: vscode
+[DEBUG] env.TERM_PROGRAM_VERSION: 1.114.0
+[DEBUG] env.TMP: C:\Users\tusha\AppData\Local\Temp
+[DEBUG] env.USERDOMAIN: PEGASUS
+[DEBUG] env.USERDOMAIN_ROAMINGPROFILE: PEGASUS
+[DEBUG] env.USERNAME: tusha
+[DEBUG] env.USERPROFILE: C:\Users\tusha
+[DEBUG] env.VSCODE_GIT_ASKPASS_EXTRA_ARGS: 
+[DEBUG] env.VSCODE_GIT_ASKPASS_MAIN: c:\Users\tusha\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\493597c785d4c5cb\askpass-main.js
+[DEBUG] env.VSCODE_GIT_ASKPASS_NODE: Z:\Microsoft VS Code\Code.exe
+[DEBUG] env.VSCODE_GIT_IPC_HANDLE: \\.\pipe\vscode-git-e20a5be7c9-sock
+[DEBUG] env.VSCODE_NONCE: 0312e39e-c451-4618-ba8c-8525022afb2a
+[DEBUG] env.WDIR: c:\
+[DEBUG] env.WINDIR: C:\WINDOWS
+[DEBUG] env.ZES_ENABLE_SYSMAN: 1
+[DEBUG] file.encoding: UTF-8
+[DEBUG] file.separator: \
+[DEBUG] flyway.version: 9.22.3
+[DEBUG] freemarker.version: 2.3.32
+[DEBUG] git-commit-id-maven-plugin.version: 6.0.0
+[DEBUG] glassfish-jaxb.version: 4.0.4
+[DEBUG] glassfish-jstl.version: 3.0.1
+[DEBUG] graphql-java.version: 21.3
+[DEBUG] groovy.version: 4.0.15
+[DEBUG] gson.version: 2.10.1
+[DEBUG] h2.version: 2.2.224
+[DEBUG] hamcrest.version: 2.2
+[DEBUG] hazelcast.version: 5.3.6
+[DEBUG] hibernate-validator.version: 8.0.1.Final
+[DEBUG] hibernate.version: 6.3.1.Final
+[DEBUG] hikaricp.version: 5.0.1
+[DEBUG] hsqldb.version: 2.7.2
+[DEBUG] htmlunit.version: 2.70.0
+[DEBUG] httpasyncclient.version: 4.1.5
+[DEBUG] httpclient5.version: 5.2.1
+[DEBUG] httpcore.version: 4.4.16
+[DEBUG] httpcore5.version: 5.2.3
+[DEBUG] infinispan.version: 14.0.21.Final
+[DEBUG] influxdb-java.version: 2.23
+[DEBUG] jackson-bom.version: 2.15.3
+[DEBUG] jakarta-activation.version: 2.1.2
+[DEBUG] jakarta-annotation.version: 2.1.1
+[DEBUG] jakarta-jms.version: 3.1.0
+[DEBUG] jakarta-json-bind.version: 3.0.0
+[DEBUG] jakarta-json.version: 2.1.3
+[DEBUG] jakarta-mail.version: 2.1.2
+[DEBUG] jakarta-management.version: 1.1.4
+[DEBUG] jakarta-persistence.version: 3.1.0
+[DEBUG] jakarta-servlet-jsp-jstl.version: 3.0.0
+[DEBUG] jakarta-servlet.version: 6.0.0
+[DEBUG] jakarta-transaction.version: 2.0.1
+[DEBUG] jakarta-validation.version: 3.0.2
+[DEBUG] jakarta-websocket.version: 2.1.1
+[DEBUG] jakarta-ws-rs.version: 3.1.0
+[DEBUG] jakarta-xml-bind.version: 4.0.1
+[DEBUG] jakarta-xml-soap.version: 3.0.1
+[DEBUG] jakarta-xml-ws.version: 4.0.1
+[DEBUG] janino.version: 3.1.10
+[DEBUG] java.class.path: C:\Users\tusha\tools\apache-maven-3.9.9\boot\plexus-classworlds-2.8.0.jar
+[DEBUG] java.class.version: 67.0
+[DEBUG] java.home: C:\Program Files\Java\jdk-23
+[DEBUG] java.io.tmpdir: C:\Users\tusha\AppData\Local\Temp\
+[DEBUG] java.library.path: C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Java\jdk-23\bin;C:\Users\tusha\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin;c:\Users\tusha\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\tusha\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\tusha\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin;Z:\Microsoft VS Code;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;c:\program files (x86)\common files\intel\shared libraries\redist\intel64\compiler;c:\windows\system32;c:\windows;c:\windows\system32\wbem;c:\windows\system32\windowspowershell\v1.0\;c:\windows\system32\openssh\;c:\program files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\MinGW\bin;C:\Program Files\Java\jdk-23\bin;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;;C:\WINDOWS\system32\config\systemprofile\AppData\Local\Muse Hub\lib;;C:\Program Files\Docker\Docker\resources\bin;C:\Users\tusha\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\tusha\AppData\Local\Programs\Python\Python313\;C:\Users\tusha\AppData\Local\Programs\Python\Launcher\;C:\Users\tusha\AppData\Local\Microsoft\WindowsApps;C:\Users\tusha\AppData\Local\Muse Hub\lib;C:\Users\tusha\AppData\Local\GitHubDesktop\bin;C:\Users\tusha\AppData\Local\Programs\Ollama;C:\Users\tusha\AppData\Roaming\npm;C:\Users\tusha\AppData\Local\Python\bin;Z:\Microsoft VS Code\bin;Z:\Antigravity\bin;.
+[DEBUG] java.runtime.name: Java(TM) SE Runtime Environment
+[DEBUG] java.runtime.version: 23.0.2+7-58
+[DEBUG] java.specification.name: Java Platform API Specification
+[DEBUG] java.specification.vendor: Oracle Corporation
+[DEBUG] java.specification.version: 23
+[DEBUG] java.vendor: Oracle Corporation
+[DEBUG] java.vendor.url: https://java.oracle.com/
+[DEBUG] java.vendor.url.bug: https://bugreport.java.com/bugreport/
+[DEBUG] java.version: 23.0.2
+[DEBUG] java.version.date: 2025-01-21
+[DEBUG] java.vm.compressedOopsMode: Zero based
+[DEBUG] java.vm.info: mixed mode, sharing
+[DEBUG] java.vm.name: Java HotSpot(TM) 64-Bit Server VM
+[DEBUG] java.vm.specification.name: Java Virtual Machine Specification
+[DEBUG] java.vm.specification.vendor: Oracle Corporation
+[DEBUG] java.vm.specification.version: 23
+[DEBUG] java.vm.vendor: Oracle Corporation
+[DEBUG] java.vm.version: 23.0.2+7-58
+[DEBUG] javax-cache.version: 1.1.1
+[DEBUG] javax-money.version: 1.1
+[DEBUG] jaxen.version: 2.0.0
+[DEBUG] jaybird.version: 5.0.2.java11
+[DEBUG] jboss-logging.version: 3.5.3.Final
+[DEBUG] jdk.debug: release
+[DEBUG] jdom2.version: 2.0.6.1
+[DEBUG] jedis.version: 5.0.2
+[DEBUG] jersey.version: 3.1.3
+[DEBUG] jetty-reactive-httpclient.version: 4.0.1
+[DEBUG] jetty.version: 12.0.3
+[DEBUG] jmustache.version: 1.15
+[DEBUG] jooq.version: 3.18.7
+[DEBUG] json-path.version: 2.8.0
+[DEBUG] json-smart.version: 2.5.0
+[DEBUG] jsonassert.version: 1.5.1
+[DEBUG] jtds.version: 1.3.1
+[DEBUG] junit-jupiter.version: 5.10.1
+[DEBUG] junit.version: 4.13.2
+[DEBUG] kafka.version: 3.6.0
+[DEBUG] kotlin-coroutines.version: 1.7.3
+[DEBUG] kotlin-serialization.version: 1.6.1
+[DEBUG] kotlin.version: 1.9.20
+[DEBUG] lettuce.version: 6.3.0.RELEASE
+[DEBUG] library.jansi.path: C:\Users\tusha\tools\apache-maven-3.9.9\lib\jansi-native
+[DEBUG] line.separator: 
+
+[DEBUG] liquibase.version: 4.24.0
+[DEBUG] log4j2.version: 2.21.1
+[DEBUG] logback.version: 1.4.11
+[DEBUG] lombok.version: 1.18.30
+[DEBUG] mariadb.version: 3.2.0
+[DEBUG] maven-antrun-plugin.version: 3.1.0
+[DEBUG] maven-assembly-plugin.version: 3.6.0
+[DEBUG] maven-clean-plugin.version: 3.3.2
+[DEBUG] maven-compiler-plugin.version: 3.11.0
+[DEBUG] maven-dependency-plugin.version: 3.6.1
+[DEBUG] maven-deploy-plugin.version: 3.1.1
+[DEBUG] maven-enforcer-plugin.version: 3.4.1
+[DEBUG] maven-failsafe-plugin.version: 3.1.2
+[DEBUG] maven-help-plugin.version: 3.4.0
+[DEBUG] maven-install-plugin.version: 3.1.1
+[DEBUG] maven-invoker-plugin.version: 3.6.0
+[DEBUG] maven-jar-plugin.version: 3.3.0
+[DEBUG] maven-javadoc-plugin.version: 3.6.2
+[DEBUG] maven-resources-plugin.version: 3.3.1
+[DEBUG] maven-shade-plugin.version: 3.5.1
+[DEBUG] maven-source-plugin.version: 3.3.0
+[DEBUG] maven-surefire-plugin.version: 3.1.2
+[DEBUG] maven-war-plugin.version: 3.4.0
+[DEBUG] maven.build.timestamp: 2026-04-07T04:28:24Z
+[DEBUG] maven.build.version: Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
+[DEBUG] maven.compiler.release: 17
+[DEBUG] maven.conf: C:\Users\tusha\tools\apache-maven-3.9.9/conf
+[DEBUG] maven.home: C:\Users\tusha\tools\apache-maven-3.9.9
+[DEBUG] maven.multiModuleProjectDirectory: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend
+[DEBUG] maven.version: 3.9.9
+[DEBUG] micrometer-tracing.version: 1.2.0
+[DEBUG] micrometer.version: 1.12.0
+[DEBUG] mockito.version: 5.7.0
+[DEBUG] mongodb.version: 4.11.1
+[DEBUG] mssql-jdbc.version: 12.4.2.jre11
+[DEBUG] mysql.version: 8.1.0
+[DEBUG] native-build-tools-plugin.version: 0.9.28
+[DEBUG] native.encoding: Cp1252
+[DEBUG] nekohtml.version: 1.9.22
+[DEBUG] neo4j-java-driver.version: 5.13.0
+[DEBUG] netty.version: 4.1.101.Final
+[DEBUG] okhttp.version: 4.12.0
+[DEBUG] opentelemetry.version: 1.31.0
+[DEBUG] oracle-database.version: 23.3.0.23.09
+[DEBUG] oracle-r2dbc.version: 1.1.1
+[DEBUG] os.arch: amd64
+[DEBUG] os.name: Windows 11
+[DEBUG] os.version: 10.0
+[DEBUG] path.separator: ;
+[DEBUG] pooled-jms.version: 3.1.5
+[DEBUG] postgresql.version: 42.6.0
+[DEBUG] project.baseUri: file:/c:/Users/tusha/Downloads/supply-chain-logistics-system%20(2)/supply-chain/backend/
+[DEBUG] project.build.sourceEncoding: UTF-8
+[DEBUG] project.reporting.outputEncoding: UTF-8
+[DEBUG] prometheus-client.version: 0.16.0
+[DEBUG] pulsar-reactive.version: 0.5.0
+[DEBUG] pulsar.version: 3.1.1
+[DEBUG] quartz.version: 2.3.2
+[DEBUG] querydsl.version: 5.0.0
+[DEBUG] r2dbc-h2.version: 1.0.0.RELEASE
+[DEBUG] r2dbc-mariadb.version: 1.1.4
+[DEBUG] r2dbc-mssql.version: 1.0.2.RELEASE
+[DEBUG] r2dbc-mysql.version: 1.0.5
+[DEBUG] r2dbc-pool.version: 1.0.1.RELEASE
+[DEBUG] r2dbc-postgresql.version: 1.0.2.RELEASE
+[DEBUG] r2dbc-proxy.version: 1.1.2.RELEASE
+[DEBUG] r2dbc-spi.version: 1.0.0.RELEASE
+[DEBUG] rabbit-amqp-client.version: 5.19.0
+[DEBUG] rabbit-stream-client.version: 0.14.0
+[DEBUG] reactive-streams.version: 1.0.4
+[DEBUG] reactor-bom.version: 2023.0.0
+[DEBUG] resource.delimiter: @
+[DEBUG] rest-assured.version: 5.3.2
+[DEBUG] rsocket.version: 1.1.3
+[DEBUG] rxjava3.version: 3.1.8
+[DEBUG] saaj-impl.version: 3.0.3
+[DEBUG] selenium-htmlunit.version: 4.13.0
+[DEBUG] selenium.version: 4.14.1
+[DEBUG] sendgrid.version: 4.9.3
+[DEBUG] skipTests: true
+[DEBUG] slf4j.version: 2.0.9
+[DEBUG] snakeyaml.version: 2.2
+[DEBUG] spring-amqp.version: 3.1.0
+[DEBUG] spring-authorization-server.version: 1.2.0
+[DEBUG] spring-batch.version: 5.1.0
+[DEBUG] spring-data-bom.version: 2023.1.0
+[DEBUG] spring-framework.version: 6.1.1
+[DEBUG] spring-graphql.version: 1.2.4
+[DEBUG] spring-hateoas.version: 2.2.0
+[DEBUG] spring-integration.version: 6.2.0
+[DEBUG] spring-kafka.version: 3.1.0
+[DEBUG] spring-ldap.version: 3.2.0
+[DEBUG] spring-pulsar.version: 1.0.0
+[DEBUG] spring-restdocs.version: 3.0.1
+[DEBUG] spring-retry.version: 2.0.4
+[DEBUG] spring-security.version: 6.2.0
+[DEBUG] spring-session.version: 3.2.0
+[DEBUG] spring-ws.version: 4.0.8
+[DEBUG] sqlite-jdbc.version: 3.43.2.0
+[DEBUG] stderr.encoding: UTF-8
+[DEBUG] stdout.encoding: UTF-8
+[DEBUG] sun.arch.data.model: 64
+[DEBUG] sun.boot.library.path: C:\Program Files\Java\jdk-23\bin
+[DEBUG] sun.cpu.endian: little
+[DEBUG] sun.cpu.isalist: amd64
+[DEBUG] sun.io.unicode.encoding: UnicodeLittle
+[DEBUG] sun.java.command: org.codehaus.plexus.classworlds.launcher.Launcher -X -DskipTests compile
+[DEBUG] sun.java.launcher: SUN_STANDARD
+[DEBUG] sun.jnu.encoding: Cp1252
+[DEBUG] sun.management.compiler: HotSpot 64-Bit Tiered Compilers
+[DEBUG] sun.os.patch.level: 
+[DEBUG] testcontainers.version: 1.19.3
+[DEBUG] thymeleaf-extras-data-attribute.version: 2.0.1
+[DEBUG] thymeleaf-extras-springsecurity.version: 3.1.2.RELEASE
+[DEBUG] thymeleaf-layout-dialect.version: 3.3.0
+[DEBUG] thymeleaf.version: 3.1.2.RELEASE
+[DEBUG] tomcat.version: 10.1.16
+[DEBUG] unboundid-ldapsdk.version: 6.0.10
+[DEBUG] undertow.version: 2.3.10.Final
+[DEBUG] user.country: IN
+[DEBUG] user.dir: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend
+[DEBUG] user.home: C:\Users\tusha
+[DEBUG] user.language: en
+[DEBUG] user.name: tusha
+[DEBUG] user.script: 
+[DEBUG] user.variant: 
+[DEBUG] versions-maven-plugin.version: 2.16.2
+[DEBUG] webjars-locator-core.version: 0.55
+[DEBUG] wsdl4j.version: 1.6.3
+[DEBUG] xml-maven-plugin.version: 1.1.0
+[DEBUG] xmlunit2.version: 2.9.1
+[DEBUG] yasson.version: 3.0.3
+[DEBUG] Using 'UTF-8' encoding to copy filtered resources.
+[DEBUG] Using 'UTF-8' encoding to copy filtered properties files.
+[DEBUG] resource with targetPath null
+directory c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\resources
+excludes []
+includes [**/application*.yml, **/application*.yaml, **/application*.properties]
+[DEBUG] ignoreDelta true
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[DEBUG] Copying file application.properties
+[DEBUG] file application.properties has a filtered file extension
+[DEBUG] Using 'UTF-8' encoding to copy filtered resource 'application.properties'.
+[DEBUG] filtering c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\resources\application.properties to c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\classes\application.properties
+[DEBUG] resource with targetPath null
+directory c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\resources
+excludes [**/application*.yml, **/application*.yaml, **/application*.properties]
+includes []
+[DEBUG] ignoreDelta true
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[DEBUG] no user filter components
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ supply-chain-backend ---
+[DEBUG] Using mirror maven-default-http-blocker (http://0.0.0.0/) for apache.snapshots (http://repository.apache.org/snapshots).
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=71600, ConflictMarker.markTime=22500, ConflictMarker.nodeCount=17, ConflictIdSorter.graphTime=18400, ConflictIdSorter.topsortTime=14000, ConflictIdSorter.conflictIdCount=12, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=179700, ConflictResolver.conflictItemCount=17, DfDependencyCollector.collectTime=169803800, DfDependencyCollector.transformTime=325600}
+[DEBUG] org.apache.maven.plugins:maven-compiler-plugin:jar:3.11.0
+[DEBUG]    org.apache.maven.shared:maven-shared-utils:jar:3.3.4:compile
+[DEBUG]       commons-io:commons-io:jar:2.6:compile
+[DEBUG]    org.apache.maven.shared:maven-shared-incremental:jar:1.1:compile
+[DEBUG]       org.codehaus.plexus:plexus-component-annotations:jar:1.5.5:compile
+[DEBUG]    org.codehaus.plexus:plexus-java:jar:1.1.2:compile
+[DEBUG]       org.ow2.asm:asm:jar:9.4:compile
+[DEBUG]       com.thoughtworks.qdox:qdox:jar:2.0.3:compile (version managed from default)
+[DEBUG]    org.codehaus.plexus:plexus-compiler-api:jar:2.13.0:compile
+[DEBUG]       org.codehaus.plexus:plexus-utils:jar:3.5.0:compile (version managed from default)
+[DEBUG]    org.codehaus.plexus:plexus-compiler-manager:jar:2.13.0:compile
+[DEBUG]    org.codehaus.plexus:plexus-compiler-javac:jar:2.13.0:runtime
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.11.0
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.11.0
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.11.0
+[DEBUG]   Included: org.apache.maven.plugins:maven-compiler-plugin:jar:3.11.0
+[DEBUG]   Included: org.apache.maven.shared:maven-shared-utils:jar:3.3.4
+[DEBUG]   Included: commons-io:commons-io:jar:2.6
+[DEBUG]   Included: org.apache.maven.shared:maven-shared-incremental:jar:1.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-component-annotations:jar:1.5.5
+[DEBUG]   Included: org.codehaus.plexus:plexus-java:jar:1.1.2
+[DEBUG]   Included: org.ow2.asm:asm:jar:9.4
+[DEBUG]   Included: com.thoughtworks.qdox:qdox:jar:2.0.3
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-api:jar:2.13.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:3.5.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-manager:jar:2.13.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-javac:jar:2.13.0
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-compiler-plugin:3.11.0, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@70dea4e]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile:default-compile' with basic configurator -->
+[DEBUG]   (s) groupId = org.projectlombok
+[DEBUG]   (s) artifactId = lombok
+[DEBUG]   (s) version = 1.18.42
+[DEBUG]   (f) annotationProcessorPaths = [org.projectlombok:lombok:1.18.42.jar]
+[DEBUG]   (f) basedir = c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend
+[DEBUG]   (f) buildDirectory = c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target
+[DEBUG]   (f) compilePath = [c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\classes, C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.2.0\spring-boot-starter-web-3.2.0.jar, C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter\3.2.0\spring-boot-starter-3.2.0.jar, C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot\3.2.0\spring-boot-3.2.0.jar, C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.2.0\spring-boot-autoconfigure-3.2.0.jar, C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.2.0\spring-boot-starter-logging-3.2.0.jar, C:\Users\tusha\.m2\repository\ch\qos\logback\logback-classic\1.4.11\logback-classic-1.4.11.jar, C:\Users\tusha\.m2\repository\ch\qos\logback\logback-core\1.4.11\logback-core-1.4.11.jar, C:\Users\tusha\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar, C:\Users\tusha\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar, C:\Users\tusha\.m2\repository\org\slf4j\jul-to-slf4j\2.0.9\jul-to-slf4j-2.0.9.jar, C:\Users\tusha\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar, C:\Users\tusha\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar, C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.2.0\spring-boot-starter-json-3.2.0.jar, C:\Users\tusha\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.3\jackson-datatype-jdk8-2.15.3.jar, C:\Users\tusha\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.3\jackson-datatype-jsr310-2.15.3.jar, C:\Users\tusha\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.3\jackson-module-parameter-names-2.15.3.jar, C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.0\spring-boot-starter-tomcat-3.2.0.jar, C:\Users\tusha\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.16\tomcat-embed-core-10.1.16.jar, C:\Users\tusha\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.16\tomcat-embed-websocket-10.1.16.jar, C:\Users\tusha\.m2\repository\org\springframework\spring-web\6.1.1\spring-web-6.1.1.jar, C:\Users\tusha\.m2\repository\org\springframework\spring-beans\6.1.1\spring-beans-6.1.1.jar, C:\Users\tusha\.m2\repository\io\micrometer\micrometer-observation\1.12.0\micrometer-observation-1.12.0.jar, C:\Users\tusha\.m2\repository\io\micrometer\micrometer-commons\1.12.0\micrometer-commons-1.12.0.jar, C:\Users\tusha\.m2\repository\org\springframework\spring-webmvc\6.1.1\spring-webmvc-6.1.1.jar, C:\Users\tusha\.m2\repository\org\springframework\spring-context\6.1.1\spring-context-6.1.1.jar, C:\Users\tusha\.m2\repository\org\springframework\spring-expression\6.1.1\spring-expression-6.1.1.jar, C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.2.0\spring-boot-starter-data-jpa-3.2.0.jar, C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-aop\3.2.0\spring-boot-starter-aop-3.2.0.jar, C:\Users\tusha\.m2\repository\org\aspectj\aspectjweaver\1.9.20.1\aspectjweaver-1.9.20.1.jar, C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.2.0\spring-boot-starter-jdbc-3.2.0.jar, C:\Users\tusha\.m2\repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar, C:\Users\tusha\.m2\repository\org\springframework\spring-jdbc\6.1.1\spring-jdbc-6.1.1.jar, C:\Users\tusha\.m2\repository\org\hibernate\orm\hibernate-core\6.3.1.Final\hibernate-core-6.3.1.Final.jar, C:\Users\tusha\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar, C:\Users\tusha\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar, C:\Users\tusha\.m2\repository\org\jboss\logging\jboss-logging\3.5.3.Final\jboss-logging-3.5.3.Final.jar, C:\Users\tusha\.m2\repository\com\fasterxml\classmate\1.6.0\classmate-1.6.0.jar, C:\Users\tusha\.m2\repository\org\antlr\antlr4-runtime\4.10.1\antlr4-runtime-4.10.1.jar, C:\Users\tusha\.m2\repository\org\springframework\data\spring-data-jpa\3.2.0\spring-data-jpa-3.2.0.jar, C:\Users\tusha\.m2\repository\org\springframework\data\spring-data-commons\3.2.0\spring-data-commons-3.2.0.jar, C:\Users\tusha\.m2\repository\org\springframework\spring-orm\6.1.1\spring-orm-6.1.1.jar, C:\Users\tusha\.m2\repository\org\springframework\spring-tx\6.1.1\spring-tx-6.1.1.jar, C:\Users\tusha\.m2\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar, C:\Users\tusha\.m2\repository\org\springframework\spring-aspects\6.1.1\spring-aspects-6.1.1.jar, C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-security\3.2.0\spring-boot-starter-security-3.2.0.jar, C:\Users\tusha\.m2\repository\org\springframework\spring-aop\6.1.1\spring-aop-6.1.1.jar, C:\Users\tusha\.m2\repository\org\springframework\security\spring-security-config\6.2.0\spring-security-config-6.2.0.jar, C:\Users\tusha\.m2\repository\org\springframework\security\spring-security-core\6.2.0\spring-security-core-6.2.0.jar, C:\Users\tusha\.m2\repository\org\springframework\security\spring-security-crypto\6.2.0\spring-security-crypto-6.2.0.jar, C:\Users\tusha\.m2\repository\org\springframework\security\spring-security-web\6.2.0\spring-security-web-6.2.0.jar, C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-validation\3.2.0\spring-boot-starter-validation-3.2.0.jar, C:\Users\tusha\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.16\tomcat-embed-el-10.1.16.jar, C:\Users\tusha\.m2\repository\org\hibernate\validator\hibernate-validator\8.0.1.Final\hibernate-validator-8.0.1.Final.jar, C:\Users\tusha\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar, C:\Users\tusha\.m2\repository\io\jsonwebtoken\jjwt-api\0.11.5\jjwt-api-0.11.5.jar, C:\Users\tusha\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.3\jackson-databind-2.15.3.jar, C:\Users\tusha\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.3\jackson-annotations-2.15.3.jar, C:\Users\tusha\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.3\jackson-core-2.15.3.jar, C:\Users\tusha\.m2\repository\org\projectlombok\lombok\1.18.42\lombok-1.18.42.jar, C:\Users\tusha\.m2\repository\org\springframework\spring-core\6.1.1\spring-core-6.1.1.jar, C:\Users\tusha\.m2\repository\org\springframework\spring-jcl\6.1.1\spring-jcl-6.1.1.jar]
+[DEBUG]   (f) compileSourceRoots = [c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java]
+[DEBUG]   (f) compilerId = javac
+[DEBUG]   (f) createMissingPackageInfoClass = true
+[DEBUG]   (f) debug = true
+[DEBUG]   (f) debugFileName = javac
+[DEBUG]   (f) enablePreview = false
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) failOnError = true
+[DEBUG]   (f) failOnWarning = false
+[DEBUG]   (f) forceJavacCompilerUse = false
+[DEBUG]   (f) fork = false
+[DEBUG]   (f) generatedSourcesDirectory = c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\generated-sources\annotations
+[DEBUG]   (f) mojoExecution = org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile {execution: default-compile}
+[DEBUG]   (f) optimize = false
+[DEBUG]   (f) outputDirectory = c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\classes
+[DEBUG]   (f) parameters = true
+[DEBUG]   (f) proc = full
+[DEBUG]   (f) project = MavenProject: com.supplychain:supply-chain-backend:1.0.0 @ c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\pom.xml
+[DEBUG]   (f) projectArtifact = com.supplychain:supply-chain-backend:jar:1.0.0
+[DEBUG]   (s) release = 17
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@7a81065e
+[DEBUG]   (f) showCompilationChanges = false
+[DEBUG]   (f) showDeprecation = false
+[DEBUG]   (f) showWarnings = true
+[DEBUG]   (f) skipMultiThreadWarning = false
+[DEBUG]   (f) source = 1.8
+[DEBUG]   (f) staleMillis = 0
+[DEBUG]   (s) target = 1.8
+[DEBUG]   (f) useIncrementalCompilation = true
+[DEBUG]   (f) verbose = false
+[DEBUG] -- end configuration --
+[DEBUG] Using compiler 'javac'.
+[DEBUG] Adding c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\generated-sources\annotations to compile source roots:
+  c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java
+[DEBUG] New compile source roots:
+  c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java
+  c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\generated-sources\annotations
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=23000, ConflictMarker.markTime=37600, ConflictMarker.nodeCount=2, ConflictIdSorter.graphTime=3500, ConflictIdSorter.topsortTime=9300, ConflictIdSorter.conflictIdCount=1, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=53000, ConflictResolver.conflictItemCount=1, DfDependencyCollector.collectTime=3511700, DfDependencyCollector.transformTime=144200}
+[DEBUG] CompilerReuseStrategy: reuseCreated
+[DEBUG] useIncrementalCompilation enabled
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\entity\Inventory.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\service\InventoryService.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\security\JwtUtils.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\RegisterRequest.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\service\WarehouseService.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\ProductDTO.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\entity\Role.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\entity\User.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\VehicleDTO.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\AuthResponse.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\entity\TrackingHistory.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\service\ProductService.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\security\CustomUserDetailsService.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\InventoryDTO.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\service\ShipmentService.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\entity\Order.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\repository\InventoryRepository.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\entity\OrderItem.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\repository\RoleRepository.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\SupplierDTO.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\OrderDTO.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\controller\GlobalExceptionHandler.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\DriverDTO.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\repository\VehicleRepository.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\config\DataSeeder.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\AddTrackingRequest.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\service\AuthService.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\WarehouseDTO.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\repository\ProductRepository.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\repository\WarehouseRepository.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\service\DashboardService.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\entity\Supplier.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\SupplyChainApplication.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\config\SecurityConfig.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\service\VehicleService.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\repository\UserRepository.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\repository\TrackingHistoryRepository.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\entity\Warehouse.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\entity\Shipment.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\repository\OrderRepository.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\ShipmentDTO.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\entity\Vehicle.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\repository\DriverRepository.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\repository\SupplierRepository.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\service\DriverService.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\TrackingHistoryDTO.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\CreateOrderRequest.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\LoginRequest.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\entity\Driver.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\entity\Product.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\service\SupplierService.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\OrderItemDTO.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\service\OrderService.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\CreateShipmentRequest.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\dto\DashboardStats.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\controller\Controllers.java
+[DEBUG] Stale source detected: c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java\com\supplychain\repository\ShipmentRepository.java
+[INFO] Changes detected - recompiling the module! :source
+[DEBUG] Classpath:
+[DEBUG]  c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\classes
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.2.0\spring-boot-starter-web-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter\3.2.0\spring-boot-starter-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot\3.2.0\spring-boot-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.2.0\spring-boot-autoconfigure-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.2.0\spring-boot-starter-logging-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\ch\qos\logback\logback-classic\1.4.11\logback-classic-1.4.11.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\ch\qos\logback\logback-core\1.4.11\logback-core-1.4.11.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\slf4j\jul-to-slf4j\2.0.9\jul-to-slf4j-2.0.9.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.2.0\spring-boot-starter-json-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.3\jackson-datatype-jdk8-2.15.3.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.3\jackson-datatype-jsr310-2.15.3.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.3\jackson-module-parameter-names-2.15.3.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.0\spring-boot-starter-tomcat-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.16\tomcat-embed-core-10.1.16.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.16\tomcat-embed-websocket-10.1.16.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\spring-web\6.1.1\spring-web-6.1.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\spring-beans\6.1.1\spring-beans-6.1.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\io\micrometer\micrometer-observation\1.12.0\micrometer-observation-1.12.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\io\micrometer\micrometer-commons\1.12.0\micrometer-commons-1.12.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\spring-webmvc\6.1.1\spring-webmvc-6.1.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\spring-context\6.1.1\spring-context-6.1.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\spring-expression\6.1.1\spring-expression-6.1.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.2.0\spring-boot-starter-data-jpa-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-aop\3.2.0\spring-boot-starter-aop-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\aspectj\aspectjweaver\1.9.20.1\aspectjweaver-1.9.20.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.2.0\spring-boot-starter-jdbc-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\spring-jdbc\6.1.1\spring-jdbc-6.1.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\hibernate\orm\hibernate-core\6.3.1.Final\hibernate-core-6.3.1.Final.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\jboss\logging\jboss-logging\3.5.3.Final\jboss-logging-3.5.3.Final.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\com\fasterxml\classmate\1.6.0\classmate-1.6.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\antlr\antlr4-runtime\4.10.1\antlr4-runtime-4.10.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\data\spring-data-jpa\3.2.0\spring-data-jpa-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\data\spring-data-commons\3.2.0\spring-data-commons-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\spring-orm\6.1.1\spring-orm-6.1.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\spring-tx\6.1.1\spring-tx-6.1.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\spring-aspects\6.1.1\spring-aspects-6.1.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-security\3.2.0\spring-boot-starter-security-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\spring-aop\6.1.1\spring-aop-6.1.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\security\spring-security-config\6.2.0\spring-security-config-6.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\security\spring-security-core\6.2.0\spring-security-core-6.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\security\spring-security-crypto\6.2.0\spring-security-crypto-6.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\security\spring-security-web\6.2.0\spring-security-web-6.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-validation\3.2.0\spring-boot-starter-validation-3.2.0.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.16\tomcat-embed-el-10.1.16.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\hibernate\validator\hibernate-validator\8.0.1.Final\hibernate-validator-8.0.1.Final.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\io\jsonwebtoken\jjwt-api\0.11.5\jjwt-api-0.11.5.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.3\jackson-databind-2.15.3.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.3\jackson-annotations-2.15.3.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.3\jackson-core-2.15.3.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\projectlombok\lombok\1.18.42\lombok-1.18.42.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\spring-core\6.1.1\spring-core-6.1.1.jar
+[DEBUG]  C:\Users\tusha\.m2\repository\org\springframework\spring-jcl\6.1.1\spring-jcl-6.1.1.jar
+[DEBUG] Source roots:
+[DEBUG]  c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java
+[DEBUG]  c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\generated-sources\annotations
+[DEBUG] Command line options:
+[DEBUG] -d c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\classes -classpath c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\classes;C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.2.0\spring-boot-starter-web-3.2.0.jar;C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter\3.2.0\spring-boot-starter-3.2.0.jar;C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot\3.2.0\spring-boot-3.2.0.jar;C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.2.0\spring-boot-autoconfigure-3.2.0.jar;C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.2.0\spring-boot-starter-logging-3.2.0.jar;C:\Users\tusha\.m2\repository\ch\qos\logback\logback-classic\1.4.11\logback-classic-1.4.11.jar;C:\Users\tusha\.m2\repository\ch\qos\logback\logback-core\1.4.11\logback-core-1.4.11.jar;C:\Users\tusha\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar;C:\Users\tusha\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\tusha\.m2\repository\org\slf4j\jul-to-slf4j\2.0.9\jul-to-slf4j-2.0.9.jar;C:\Users\tusha\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\tusha\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.2.0\spring-boot-starter-json-3.2.0.jar;C:\Users\tusha\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.3\jackson-datatype-jdk8-2.15.3.jar;C:\Users\tusha\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.3\jackson-datatype-jsr310-2.15.3.jar;C:\Users\tusha\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.3\jackson-module-parameter-names-2.15.3.jar;C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.0\spring-boot-starter-tomcat-3.2.0.jar;C:\Users\tusha\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.16\tomcat-embed-core-10.1.16.jar;C:\Users\tusha\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.16\tomcat-embed-websocket-10.1.16.jar;C:\Users\tusha\.m2\repository\org\springframework\spring-web\6.1.1\spring-web-6.1.1.jar;C:\Users\tusha\.m2\repository\org\springframework\spring-beans\6.1.1\spring-beans-6.1.1.jar;C:\Users\tusha\.m2\repository\io\micrometer\micrometer-observation\1.12.0\micrometer-observation-1.12.0.jar;C:\Users\tusha\.m2\repository\io\micrometer\micrometer-commons\1.12.0\micrometer-commons-1.12.0.jar;C:\Users\tusha\.m2\repository\org\springframework\spring-webmvc\6.1.1\spring-webmvc-6.1.1.jar;C:\Users\tusha\.m2\repository\org\springframework\spring-context\6.1.1\spring-context-6.1.1.jar;C:\Users\tusha\.m2\repository\org\springframework\spring-expression\6.1.1\spring-expression-6.1.1.jar;C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.2.0\spring-boot-starter-data-jpa-3.2.0.jar;C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-aop\3.2.0\spring-boot-starter-aop-3.2.0.jar;C:\Users\tusha\.m2\repository\org\aspectj\aspectjweaver\1.9.20.1\aspectjweaver-1.9.20.1.jar;C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.2.0\spring-boot-starter-jdbc-3.2.0.jar;C:\Users\tusha\.m2\repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar;C:\Users\tusha\.m2\repository\org\springframework\spring-jdbc\6.1.1\spring-jdbc-6.1.1.jar;C:\Users\tusha\.m2\repository\org\hibernate\orm\hibernate-core\6.3.1.Final\hibernate-core-6.3.1.Final.jar;C:\Users\tusha\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\tusha\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\tusha\.m2\repository\org\jboss\logging\jboss-logging\3.5.3.Final\jboss-logging-3.5.3.Final.jar;C:\Users\tusha\.m2\repository\com\fasterxml\classmate\1.6.0\classmate-1.6.0.jar;C:\Users\tusha\.m2\repository\org\antlr\antlr4-runtime\4.10.1\antlr4-runtime-4.10.1.jar;C:\Users\tusha\.m2\repository\org\springframework\data\spring-data-jpa\3.2.0\spring-data-jpa-3.2.0.jar;C:\Users\tusha\.m2\repository\org\springframework\data\spring-data-commons\3.2.0\spring-data-commons-3.2.0.jar;C:\Users\tusha\.m2\repository\org\springframework\spring-orm\6.1.1\spring-orm-6.1.1.jar;C:\Users\tusha\.m2\repository\org\springframework\spring-tx\6.1.1\spring-tx-6.1.1.jar;C:\Users\tusha\.m2\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;C:\Users\tusha\.m2\repository\org\springframework\spring-aspects\6.1.1\spring-aspects-6.1.1.jar;C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-security\3.2.0\spring-boot-starter-security-3.2.0.jar;C:\Users\tusha\.m2\repository\org\springframework\spring-aop\6.1.1\spring-aop-6.1.1.jar;C:\Users\tusha\.m2\repository\org\springframework\security\spring-security-config\6.2.0\spring-security-config-6.2.0.jar;C:\Users\tusha\.m2\repository\org\springframework\security\spring-security-core\6.2.0\spring-security-core-6.2.0.jar;C:\Users\tusha\.m2\repository\org\springframework\security\spring-security-crypto\6.2.0\spring-security-crypto-6.2.0.jar;C:\Users\tusha\.m2\repository\org\springframework\security\spring-security-web\6.2.0\spring-security-web-6.2.0.jar;C:\Users\tusha\.m2\repository\org\springframework\boot\spring-boot-starter-validation\3.2.0\spring-boot-starter-validation-3.2.0.jar;C:\Users\tusha\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.16\tomcat-embed-el-10.1.16.jar;C:\Users\tusha\.m2\repository\org\hibernate\validator\hibernate-validator\8.0.1.Final\hibernate-validator-8.0.1.Final.jar;C:\Users\tusha\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;C:\Users\tusha\.m2\repository\io\jsonwebtoken\jjwt-api\0.11.5\jjwt-api-0.11.5.jar;C:\Users\tusha\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.3\jackson-databind-2.15.3.jar;C:\Users\tusha\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.3\jackson-annotations-2.15.3.jar;C:\Users\tusha\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.3\jackson-core-2.15.3.jar;C:\Users\tusha\.m2\repository\org\projectlombok\lombok\1.18.42\lombok-1.18.42.jar;C:\Users\tusha\.m2\repository\org\springframework\spring-core\6.1.1\spring-core-6.1.1.jar;C:\Users\tusha\.m2\repository\org\springframework\spring-jcl\6.1.1\spring-jcl-6.1.1.jar; -sourcepath c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\src\main\java;c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\generated-sources\annotations; -s c:\Users\tusha\Downloads\supply-chain-logistics-system (2)\supply-chain\backend\target\generated-sources\annotations -proc:full -processorpath C:\Users\tusha\.m2\repository\org\projectlombok\lombok\1.18.42\lombok-1.18.42.jar; -g -parameters --release 17 -encoding UTF-8
+[DEBUG] incrementalBuildHelper#beforeRebuildExecution
+[INFO] Compiling 57 source files with javac [debug release 17] to target\classes
+[DEBUG] incrementalBuildHelper#afterRebuildExecution
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/security/JwtUtils.java:[58,8] class JwtAuthFilter is public, should be declared in a file named JwtAuthFilter.java
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/DashboardService.java:[31,30] cannot find symbol
+  symbol:   method builder()
+  location: class com.supplychain.dto.DashboardStats
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[38,26] cannot find symbol
+  symbol:   method getOrderId()
+  location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[38,72] cannot find symbol
+  symbol:   method getOrderId()
+  location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[39,30] cannot find symbol
+  symbol:   method getVehicleId()
+  location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[39,80] cannot find symbol
+  symbol:   method getVehicleId()
+  location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[40,28] cannot find symbol
+  symbol:   method getDriverId()
+  location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[40,76] cannot find symbol
+  symbol:   method getDriverId()
+  location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[42,30] cannot find symbol
+  symbol:   method builder()
+  location: class com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[43,72] cannot find symbol
+  symbol:   method getEstimatedArrival()
+  location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[44,28] cannot find symbol
+  symbol:   method getOrigin()
+  location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[44,57] cannot find symbol
+  symbol:   method getDestination()
+  location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[44,85] cannot find symbol
+  symbol:   method getNotes()
+  location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[47,35] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable order of type com.supplychain.entity.Order
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[48,39] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable vehicle of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[49,37] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable driver of type com.supplychain.entity.Driver
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[56,10] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[58,14] cannot find symbol
+  symbol:   method setActualArrival(java.time.LocalDateTime)
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[59,18] cannot find symbol
+  symbol:   method getOrder()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[59,42] cannot find symbol
+  symbol:   method getOrder()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[59,94] cannot find symbol
+  symbol:   method getOrder()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[60,18] cannot find symbol
+  symbol:   method getVehicle()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[60,44] cannot find symbol
+  symbol:   method getVehicle()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[60,100] cannot find symbol
+  symbol:   method getVehicle()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[61,18] cannot find symbol
+  symbol:   method getDriver()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[61,43] cannot find symbol
+  symbol:   method getDriver()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[61,97] cannot find symbol
+  symbol:   method getDriver()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[68,45] cannot find symbol
+  symbol:   method builder()
+  location: class com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[68,80] cannot find symbol
+  symbol:   method getLocation()
+  location: variable req of type com.supplychain.dto.AddTrackingRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[69,28] cannot find symbol
+  symbol:   method getStatus()
+  location: variable req of type com.supplychain.dto.AddTrackingRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[69,57] cannot find symbol
+  symbol:   method getDescription()
+  location: variable req of type com.supplychain.dto.AddTrackingRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[70,30] cannot find symbol
+  symbol:   method getLatitude()
+  location: variable req of type com.supplychain.dto.AddTrackingRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[70,59] cannot find symbol
+  symbol:   method getLongitude()
+  location: variable req of type com.supplychain.dto.AddTrackingRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[72,34] cannot find symbol
+  symbol:   method builder()
+  location: class com.supplychain.dto.TrackingHistoryDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[72,53] cannot find symbol
+  symbol:   method getId()
+  location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[72,77] cannot find symbol
+  symbol:   method getLocation()
+  location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[73,30] cannot find symbol
+  symbol:   method getStatus()
+  location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[73,61] cannot find symbol
+  symbol:   method getDescription()
+  location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[74,32] cannot find symbol
+  symbol:   method getLatitude()
+  location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[74,63] cannot find symbol
+  symbol:   method getLongitude()
+  location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[75,33] cannot find symbol
+  symbol:   method getTimestamp()
+  location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[81,45] cannot find symbol
+  symbol:   method getTrackingHistory()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[81,78] cannot find symbol
+  symbol:   method getTrackingHistory()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[83,46] cannot find symbol
+  symbol:   method builder()
+  location: class com.supplychain.dto.TrackingHistoryDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[86,67] cannot find symbol
+  symbol:   method getId()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[89,27] cannot find symbol
+  symbol:   method builder()
+  location: class com.supplychain.dto.ShipmentDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[89,42] cannot find symbol
+  symbol:   method getId()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[89,68] cannot find symbol
+  symbol:   method getTrackingNumber()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[89,98] cannot find symbol
+  symbol:   method getStatus()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[90,32] cannot find symbol
+  symbol:   method getDispatchDate()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[90,70] cannot find symbol
+  symbol:   method getEstimatedArrival()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[91,33] cannot find symbol
+  symbol:   method getActualArrival()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[91,62] cannot find symbol
+  symbol:   method getOrigin()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[91,89] cannot find symbol
+  symbol:   method getDestination()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[92,25] cannot find symbol
+  symbol:   method getNotes()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[93,27] cannot find symbol
+  symbol:   method getOrder()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[93,50] cannot find symbol
+  symbol:   method getOrder()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[94,31] cannot find symbol
+  symbol:   method getOrder()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[94,54] cannot find symbol
+  symbol:   method getOrder()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[95,29] cannot find symbol
+  symbol:   method getVehicle()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[95,54] cannot find symbol
+  symbol:   method getVehicle()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[96,32] cannot find symbol
+  symbol:   method getVehicle()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[96,57] cannot find symbol
+  symbol:   method getVehicle()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[97,28] cannot find symbol
+  symbol:   method getDriver()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[97,52] cannot find symbol
+  symbol:   method getDriver()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[98,30] cannot find symbol
+  symbol:   method getDriver()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[98,54] cannot find symbol
+  symbol:   method getDriver()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[99,54] cannot find symbol
+  symbol:   method getCreatedAt()
+  location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[29,28] cannot find symbol
+  symbol:   method builder()
+  location: class com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[29,55] cannot find symbol
+  symbol:   method getLicensePlate()
+  location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[29,83] cannot find symbol
+  symbol:   method getType()
+  location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[30,26] cannot find symbol
+  symbol:   method getMake()
+  location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[30,47] cannot find symbol
+  symbol:   method getModel()
+  location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[30,68] cannot find symbol
+  symbol:   method getYear()
+  location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[31,30] cannot find symbol
+  symbol:   method getCapacity()
+  location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[37,22] cannot find symbol
+  symbol:   method getType()
+  location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[37,48] cannot find symbol
+  symbol:   method getMake()
+  location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[37,75] cannot find symbol
+  symbol:   method getModel()
+  location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[38,22] cannot find symbol
+  symbol:   method getYear()
+  location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[38,52] cannot find symbol
+  symbol:   method getCapacity()
+  location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[38,84] cannot find symbol
+  symbol:   method getStatus()
+  location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[42,81] cannot find symbol
+  symbol:   method setActive(boolean)
+  location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[45,26] cannot find symbol
+  symbol:   method builder()
+  location: class com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[45,41] cannot find symbol
+  symbol:   method getId()
+  location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[45,65] cannot find symbol
+  symbol:   method getLicensePlate()
+  location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[45,91] cannot find symbol
+  symbol:   method getType()
+  location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[46,24] cannot find symbol
+  symbol:   method getMake()
+  location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[46,43] cannot find symbol
+  symbol:   method getModel()
+  location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[46,62] cannot find symbol
+  symbol:   method getYear()
+  location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[46,84] cannot find symbol
+  symbol:   method getCapacity()
+  location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[47,26] cannot find symbol
+  symbol:   method getStatus()
+  location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[47,48] cannot find symbol
+  symbol:   method isActive()
+  location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[47,72] cannot find symbol
+  symbol:   method getCreatedAt()
+  location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[28,64] cannot find symbol
+  symbol:   method getUsername()
+  location: variable request of type com.supplychain.dto.LoginRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[28,87] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.supplychain.dto.LoginRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[35,58] cannot find symbol
+  symbol:   method getUsername()
+  location: variable request of type com.supplychain.dto.LoginRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[37,51] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.supplychain.entity.User
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[38,34] cannot find symbol
+  symbol:   method getRoles()
+  location: variable user of type com.supplychain.entity.User
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[40,28] cannot find symbol
+  symbol:   method builder()
+  location: class com.supplychain.dto.AuthResponse
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[42,27] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.supplychain.entity.User
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.913 s
+[INFO] Finished at: 2026-04-07T09:58:28+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project supply-chain-backend: Compilation failure: Compilation failure: 
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/security/JwtUtils.java:[58,8] class JwtAuthFilter is public, should be declared in a file named JwtAuthFilter.java
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/DashboardService.java:[31,30] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.supplychain.dto.DashboardStats
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[38,26] cannot find symbol
+[ERROR]   symbol:   method getOrderId()
+[ERROR]   location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[38,72] cannot find symbol
+[ERROR]   symbol:   method getOrderId()
+[ERROR]   location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[39,30] cannot find symbol
+[ERROR]   symbol:   method getVehicleId()
+[ERROR]   location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[39,80] cannot find symbol
+[ERROR]   symbol:   method getVehicleId()
+[ERROR]   location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[40,28] cannot find symbol
+[ERROR]   symbol:   method getDriverId()
+[ERROR]   location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[40,76] cannot find symbol
+[ERROR]   symbol:   method getDriverId()
+[ERROR]   location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[42,30] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[43,72] cannot find symbol
+[ERROR]   symbol:   method getEstimatedArrival()
+[ERROR]   location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[44,28] cannot find symbol
+[ERROR]   symbol:   method getOrigin()
+[ERROR]   location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[44,57] cannot find symbol
+[ERROR]   symbol:   method getDestination()
+[ERROR]   location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[44,85] cannot find symbol
+[ERROR]   symbol:   method getNotes()
+[ERROR]   location: variable req of type com.supplychain.dto.CreateShipmentRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[47,35] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable order of type com.supplychain.entity.Order
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[48,39] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable vehicle of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[49,37] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable driver of type com.supplychain.entity.Driver
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[56,10] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[58,14] cannot find symbol
+[ERROR]   symbol:   method setActualArrival(java.time.LocalDateTime)
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[59,18] cannot find symbol
+[ERROR]   symbol:   method getOrder()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[59,42] cannot find symbol
+[ERROR]   symbol:   method getOrder()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[59,94] cannot find symbol
+[ERROR]   symbol:   method getOrder()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[60,18] cannot find symbol
+[ERROR]   symbol:   method getVehicle()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[60,44] cannot find symbol
+[ERROR]   symbol:   method getVehicle()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[60,100] cannot find symbol
+[ERROR]   symbol:   method getVehicle()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[61,18] cannot find symbol
+[ERROR]   symbol:   method getDriver()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[61,43] cannot find symbol
+[ERROR]   symbol:   method getDriver()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[61,97] cannot find symbol
+[ERROR]   symbol:   method getDriver()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[68,45] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[68,80] cannot find symbol
+[ERROR]   symbol:   method getLocation()
+[ERROR]   location: variable req of type com.supplychain.dto.AddTrackingRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[69,28] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable req of type com.supplychain.dto.AddTrackingRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[69,57] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable req of type com.supplychain.dto.AddTrackingRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[70,30] cannot find symbol
+[ERROR]   symbol:   method getLatitude()
+[ERROR]   location: variable req of type com.supplychain.dto.AddTrackingRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[70,59] cannot find symbol
+[ERROR]   symbol:   method getLongitude()
+[ERROR]   location: variable req of type com.supplychain.dto.AddTrackingRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[72,34] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.supplychain.dto.TrackingHistoryDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[72,53] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[72,77] cannot find symbol
+[ERROR]   symbol:   method getLocation()
+[ERROR]   location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[73,30] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[73,61] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[74,32] cannot find symbol
+[ERROR]   symbol:   method getLatitude()
+[ERROR]   location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[74,63] cannot find symbol
+[ERROR]   symbol:   method getLongitude()
+[ERROR]   location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[75,33] cannot find symbol
+[ERROR]   symbol:   method getTimestamp()
+[ERROR]   location: variable saved of type com.supplychain.entity.TrackingHistory
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[81,45] cannot find symbol
+[ERROR]   symbol:   method getTrackingHistory()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[81,78] cannot find symbol
+[ERROR]   symbol:   method getTrackingHistory()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[83,46] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.supplychain.dto.TrackingHistoryDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[86,67] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[89,27] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.supplychain.dto.ShipmentDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[89,42] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[89,68] cannot find symbol
+[ERROR]   symbol:   method getTrackingNumber()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[89,98] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[90,32] cannot find symbol
+[ERROR]   symbol:   method getDispatchDate()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[90,70] cannot find symbol
+[ERROR]   symbol:   method getEstimatedArrival()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[91,33] cannot find symbol
+[ERROR]   symbol:   method getActualArrival()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[91,62] cannot find symbol
+[ERROR]   symbol:   method getOrigin()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[91,89] cannot find symbol
+[ERROR]   symbol:   method getDestination()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[92,25] cannot find symbol
+[ERROR]   symbol:   method getNotes()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[93,27] cannot find symbol
+[ERROR]   symbol:   method getOrder()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[93,50] cannot find symbol
+[ERROR]   symbol:   method getOrder()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[94,31] cannot find symbol
+[ERROR]   symbol:   method getOrder()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[94,54] cannot find symbol
+[ERROR]   symbol:   method getOrder()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[95,29] cannot find symbol
+[ERROR]   symbol:   method getVehicle()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[95,54] cannot find symbol
+[ERROR]   symbol:   method getVehicle()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[96,32] cannot find symbol
+[ERROR]   symbol:   method getVehicle()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[96,57] cannot find symbol
+[ERROR]   symbol:   method getVehicle()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[97,28] cannot find symbol
+[ERROR]   symbol:   method getDriver()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[97,52] cannot find symbol
+[ERROR]   symbol:   method getDriver()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[98,30] cannot find symbol
+[ERROR]   symbol:   method getDriver()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[98,54] cannot find symbol
+[ERROR]   symbol:   method getDriver()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/ShipmentService.java:[99,54] cannot find symbol
+[ERROR]   symbol:   method getCreatedAt()
+[ERROR]   location: variable s of type com.supplychain.entity.Shipment
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[29,28] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[29,55] cannot find symbol
+[ERROR]   symbol:   method getLicensePlate()
+[ERROR]   location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[29,83] cannot find symbol
+[ERROR]   symbol:   method getType()
+[ERROR]   location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[30,26] cannot find symbol
+[ERROR]   symbol:   method getMake()
+[ERROR]   location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[30,47] cannot find symbol
+[ERROR]   symbol:   method getModel()
+[ERROR]   location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[30,68] cannot find symbol
+[ERROR]   symbol:   method getYear()
+[ERROR]   location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[31,30] cannot find symbol
+[ERROR]   symbol:   method getCapacity()
+[ERROR]   location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[37,22] cannot find symbol
+[ERROR]   symbol:   method getType()
+[ERROR]   location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[37,48] cannot find symbol
+[ERROR]   symbol:   method getMake()
+[ERROR]   location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[37,75] cannot find symbol
+[ERROR]   symbol:   method getModel()
+[ERROR]   location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[38,22] cannot find symbol
+[ERROR]   symbol:   method getYear()
+[ERROR]   location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[38,52] cannot find symbol
+[ERROR]   symbol:   method getCapacity()
+[ERROR]   location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[38,84] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable dto of type com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[42,81] cannot find symbol
+[ERROR]   symbol:   method setActive(boolean)
+[ERROR]   location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[45,26] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.supplychain.dto.VehicleDTO
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[45,41] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[45,65] cannot find symbol
+[ERROR]   symbol:   method getLicensePlate()
+[ERROR]   location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[45,91] cannot find symbol
+[ERROR]   symbol:   method getType()
+[ERROR]   location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[46,24] cannot find symbol
+[ERROR]   symbol:   method getMake()
+[ERROR]   location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[46,43] cannot find symbol
+[ERROR]   symbol:   method getModel()
+[ERROR]   location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[46,62] cannot find symbol
+[ERROR]   symbol:   method getYear()
+[ERROR]   location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[46,84] cannot find symbol
+[ERROR]   symbol:   method getCapacity()
+[ERROR]   location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[47,26] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[47,48] cannot find symbol
+[ERROR]   symbol:   method isActive()
+[ERROR]   location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/VehicleService.java:[47,72] cannot find symbol
+[ERROR]   symbol:   method getCreatedAt()
+[ERROR]   location: variable v of type com.supplychain.entity.Vehicle
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[28,64] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable request of type com.supplychain.dto.LoginRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[28,87] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.supplychain.dto.LoginRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[35,58] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable request of type com.supplychain.dto.LoginRequest
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[37,51] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.supplychain.entity.User
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[38,34] cannot find symbol
+[ERROR]   symbol:   method getRoles()
+[ERROR]   location: variable user of type com.supplychain.entity.User
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[40,28] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.supplychain.dto.AuthResponse
+[ERROR] /c:/Users/tusha/Downloads/supply-chain-logistics-system (2)/supply-chain/backend/src/main/java/com/supplychain/service/AuthService.java:[42,27] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.supplychain.entity.User
+[ERROR] -> [Help 1]
+org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project supply-chain-backend: Compilation failure
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:333)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:316)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:906)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:283)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:206)
+    at jdk.internal.reflect.DirectMethodHandleAccessor.invoke (DirectMethodHandleAccessor.java:103)
+    at java.lang.reflect.Method.invoke (Method.java:580)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:361)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+Caused by: org.apache.maven.plugin.compiler.CompilationFailureException: Compilation failure
+    at org.apache.maven.plugin.compiler.AbstractCompilerMojo.execute (AbstractCompilerMojo.java:1212)
+    at org.apache.maven.plugin.compiler.CompilerMojo.execute (CompilerMojo.java:193)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:126)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:328)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:316)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:906)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:283)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:206)
+    at jdk.internal.reflect.DirectMethodHandleAccessor.invoke (DirectMethodHandleAccessor.java:103)
+    at java.lang.reflect.Method.invoke (Method.java:580)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:361)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+[ERROR] 
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[DEBUG] Shutting down adapter factory; available factories [file-lock, rwlock-local, semaphore-local, noop]; available name mappers [discriminating, file-gav, file-hgav, file-static, gav, static]
+[DEBUG] Shutting down 'file-lock' factory
+[DEBUG] Shutting down 'rwlock-local' factory
+[DEBUG] Shutting down 'semaphore-local' factory
+[DEBUG] Shutting down 'noop' factory
